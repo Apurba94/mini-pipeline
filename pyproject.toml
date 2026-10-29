@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-pipeline"
+version = "0.1.0"
+description = "Tiny make-like pipeline runner that re-executes steps only when input hashes change."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "JANIN A APURBA", email = "japurba97@gmail.com"}]
+keywords = ["research", "automation", "reproducibility", "academic"]
+dependencies = []
+
+[project.scripts]
+mini-pipeline = "mini_pipeline.cli:main"
+
+[tool.setuptools]
+packages = ["mini_pipeline"]

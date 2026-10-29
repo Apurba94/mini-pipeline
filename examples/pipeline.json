@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {"name": "clean", "cmd": "python scripts/clean.py data/raw.csv build/clean.csv",
+     "inputs": ["scripts/clean.py", "data/raw.csv"], "outputs": ["build/clean.csv"]},
+    {"name": "stats", "cmd": "python scripts/stats.py build/clean.csv build/stats.json",
+     "inputs": ["scripts/stats.py", "build/clean.csv"], "outputs": ["build/stats.json"]},
+    {"name": "figure", "cmd": "python scripts/plot.py build/stats.json build/fig1.png",
+     "inputs": ["scripts/plot.py", "build/stats.json"], "outputs": ["build/fig1.png"]}
+  ]
+}
